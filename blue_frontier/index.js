@@ -1188,6 +1188,11 @@ function buildScorerAliases() {
     "reijnders": "tijjani reijnders",
     "norgaard": "christian nørgaard",
     "nørgaard": "christian nørgaard",
+    // Pascal Groß (Brighton) — ß often typed as b (Grob) or ss (Gross). Squad auto-maps "pascal gross".
+    "grob": "pascal groß",
+    "gross": "pascal groß",
+    "groß": "pascal groß",
+    "pascal grob": "pascal groß",
     "og": "own goal",
     "own goal": "own goal",
   };
