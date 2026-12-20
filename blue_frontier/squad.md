@@ -1,6 +1,6 @@
 # Everton Bot — Squads & Aliases (2026–27)
 
-**Last updated:** 2026-11-19  
+**Last updated:** 2026-12-20  
 **Source of truth:** `index.js` — run `node scripts/regenerate-reference-md.js` after squad or alias changes.
 
 ---
@@ -175,6 +175,9 @@ João Virgínia, John Ruddy, José Sá, Sam Johnstone, Kieran Trippier, Santiago
 | `dwight` | dwight mcneil |
 | `evil saka` | tyrique george |
 | `gakpo` | cody gakpo |
+| `grob` | pascal groß |
+| `gross` | pascal groß |
+| `groß` | pascal groß |
 | `hee chan` | hee-chan hwang |
 | `hee-chan` | hee-chan hwang |
 | `hwang` | hee-chan hwang |
@@ -222,6 +225,7 @@ João Virgínia, John Ruddy, José Sá, Sam Johnstone, Kieran Trippier, Santiago
 | `og` | own goal |
 | `own goal` | own goal |
 | `pape matar sarr` | pape sarr |
+| `pascal grob` | pascal groß |
 | `pigeon` | richarlison |
 | `randall kolo muani` | randal kolo muani |
 | `reijnders` | tijjani reijnders |

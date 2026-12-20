@@ -467,6 +467,25 @@ const ALL_FIXTURES = [
     home: "Fleetwood Town", away: "Everton", opponent: "Fleetwood Town",
     evertonHome: false, venue: "Highbury Stadium", srMatchId: null,
   },
+  {
+    id: "EFLR6", kickoffUTC: "2027-01-11T14:00:00Z", label: "Mon 11 Jan 9:00 AM EST",
+    competition: "efl_cup",
+    home: "Everton", away: "Manchester City", opponent: "Manchester City",
+    evertonHome: true, venue: "Hill Dickinson Stadium", srMatchId: null,
+  },
+  {
+    id: "EFLR7", kickoffUTC: "2027-02-01T14:00:00Z", label: "Mon 01 Feb 9:00 AM EST",
+    competition: "efl_cup",
+    home: "Manchester City", away: "Everton", opponent: "Manchester City",
+    evertonHome: false, venue: "Etihad Stadium", srMatchId: null,
+  },
+  // ── FA Cup — competition: "fa_cup" → /predict shows FA: prefix ──
+  {
+    id: "FAR3", kickoffUTC: "2027-01-08T19:30:00Z", label: "Fri 08 Jan 2:30 PM EST",
+    competition: "fa_cup",
+    home: "Wolverhampton Wanderers", away: "Everton", opponent: "Wolverhampton Wanderers",
+    evertonHome: false, venue: "Molineux Stadium", srMatchId: null,
+  },
   // ── Premier League ──
   {
     id: "MW1", kickoffUTC: "2026-08-22T14:00:00Z", label: "Sat 22 Aug 10:00 AM EDT",

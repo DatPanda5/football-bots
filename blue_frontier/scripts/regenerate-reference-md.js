@@ -60,6 +60,9 @@ const VENUES = {
   EFLR3: "Hill Dickinson Stadium",
   EFLR4: "Hill Dickinson Stadium",
   EFLR5: "Highbury Stadium",
+  EFLR6: "Hill Dickinson Stadium",
+  EFLR7: "Etihad Stadium",
+  FAR3: "Molineux Stadium",
 };
 
 const today = new Date().toISOString().slice(0, 10);
@@ -98,6 +101,11 @@ function writeFixturesMd(fixtures) {
   if (efl.length) {
     md += "\n---\n\n";
     md += fixtureTable(efl, "EFL Cup (Carabao Cup)");
+  }
+  const fa = fixtures.filter((f) => f.competition === "fa_cup");
+  if (fa.length) {
+    md += "\n---\n\n";
+    md += fixtureTable(fa, "FA Cup");
   }
   md += "\n---\n\n## Broadcast defaults\n\n";
   md += "- **EFL Cup:** US streams on **Paramount+** (applied automatically when `competition: \"efl_cup\"`).\n";
