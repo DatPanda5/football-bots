@@ -590,6 +590,7 @@ const ALL_FIXTURES = [
     competition: "premier_league",
     home: "Nottingham Forest", away: "Everton", opponent: "Nottingham Forest",
     evertonHome: false, venue: "The City Ground", srMatchId: null,
+    mainReferee: "Sam Barrott", varReferee: "Tim Wood",
   },
   {
     id: "MW17", kickoffUTC: "2026-12-26T15:00:00Z", label: "Sat 26 Dec 10:00 AM EST",
