@@ -1,6 +1,6 @@
 # Everton 2026–27 Fixtures
 
-**Last updated:** 2026-11-19  
+**Last updated:** 2026-12-20  
 **Source of truth:** `index.js` → `ALL_FIXTURES` — run `node scripts/regenerate-reference-md.js` after fixture changes.
 
 [evertonfc.com fixtures](https://www.evertonfc.com/matches/men/fixtures)
@@ -73,6 +73,16 @@
 | EFLR3 | Wed 16 Sep 2:45 PM EDT | Everton vs Wolverhampton Wanderers | Hill Dickinson Stadium | H |
 | EFLR4 | Thu 29 Oct 3:45 PM EDT | Everton vs Newcastle United | Hill Dickinson Stadium | H |
 | EFLR5 | Thu 17 Dec 3:00 PM EST | Fleetwood Town vs Everton | Highbury Stadium | A |
+| EFLR6 | Mon 11 Jan 9:00 AM EST | Everton vs Manchester City | Hill Dickinson Stadium | H |
+| EFLR7 | Mon 01 Feb 9:00 AM EST | Manchester City vs Everton | Etihad Stadium | A |
+
+---
+
+## FA Cup
+
+| ID | Date (ET) | Match | Venue | H/A |
+|----|-----------|-------|-------|-----|
+| FAR3 | Fri 08 Jan 2:30 PM EST | Wolverhampton Wanderers vs Everton | Molineux Stadium | A |
 
 ---
 
@@ -93,6 +103,9 @@
 - **EFLR3** — `2026-09-16T18:45:00Z`
 - **EFLR4** — `2026-10-29T19:45:00Z`
 - **EFLR5** — `2026-12-17T20:00:00Z`
+- **EFLR6** — `2027-01-11T14:00:00Z`
+- **EFLR7** — `2027-02-01T14:00:00Z`
+- **FAR3** — `2027-01-08T19:30:00Z`
 - **MW1** — `2026-08-22T14:00:00Z`
 - **MW2** — `2026-08-29T14:00:00Z`
 - **MW3** — `2026-09-06T13:00:00Z`
